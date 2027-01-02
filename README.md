@@ -2,10 +2,11 @@
 
 Resumen diario de noticias de inteligencia artificial, generado automáticamente.
 
-**Último informe:** [2027-01-01](noticias/2027/01/2027-01-01.md)
+**Último informe:** [2027-01-02](noticias/2027/01/2027-01-02.md)
 
 ## Archivo
 
+- [2027-01-02](noticias/2027/01/2027-01-02.md)
 - [2027-01-01](noticias/2027/01/2027-01-01.md)
 - [2026-12-31](noticias/2026/12/2026-12-31.md)
 - [2026-12-30](noticias/2026/12/2026-12-30.md)
